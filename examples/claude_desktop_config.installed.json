@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "railindia": {
+      "command": "railindia-mcp",
+      "env": {
+        "ERAIL_API_KEY": "your_key_here"
+      }
+    }
+  }
+}

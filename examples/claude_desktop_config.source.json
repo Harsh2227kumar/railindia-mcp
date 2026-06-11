@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "railindia": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "C:/absolute/path/to/railindia-mcp",
+        "railindia-mcp"
+      ],
+      "env": {
+        "ERAIL_API_KEY": "your_key_here"
+      }
+    }
+  }
+}
